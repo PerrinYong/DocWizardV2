@@ -1,0 +1,77 @@
+{
+  "archive_dir": "E:\\1-Projects\\DocWizardByAgent\\A02_归档_第二轮",
+  "archived_items": [
+    {
+      "source": "E:\\1-Projects\\DocWizardByAgent\\08_第二轮已填写_大单元教学设计.docx",
+      "target": "E:\\1-Projects\\DocWizardByAgent\\A02_归档_第二轮\\08_第二轮已填写_大单元教学设计.docx",
+      "type": "file"
+    },
+    {
+      "source": "E:\\1-Projects\\DocWizardByAgent\\B02_第二轮执行",
+      "target": "E:\\1-Projects\\DocWizardByAgent\\A02_归档_第二轮\\B02_第二轮执行",
+      "type": "dir"
+    }
+  ],
+  "file_hashes": [
+    {
+      "file": "A02_归档_第二轮\\08_第二轮已填写_大单元教学设计.docx",
+      "sha256": "71a5e4814d1dde1b2372d42d56eeee310c6f6d4956d458595b11a57441b7b200",
+      "size": 40979
+    },
+    {
+      "file": "A02_归档_第二轮\\B02_第二轮执行\\01_动作日志.md",
+      "sha256": "f2c8c53528551e48da14049a33f5872b9d925c68f364d9c3222ec88a02a0d5b0",
+      "size": 2906
+    },
+    {
+      "file": "A02_归档_第二轮\\B02_第二轮执行\\02_输入文件盘点.json",
+      "sha256": "c42ba158d1417fcb8542284aaee4f8d1fce187a7b8972a68294cf27502f71fb1",
+      "size": 2211
+    },
+    {
+      "file": "A02_归档_第二轮\\B02_第二轮执行\\03_docx表格结构与可写单元分析.json",
+      "sha256": "274292a90fa6ab07fd0172a34081a6f7f177f3c26dd5759745eecfcff0ec1596",
+      "size": 261265
+    },
+    {
+      "file": "A02_归档_第二轮\\B02_第二轮执行\\04_Agent结果归档.md",
+      "sha256": "f41b408e14deafe9267f4e5e85e5d0192d79ab1890b35e739a63f038985d071d",
+      "size": 985
+    },
+    {
+      "file": "A02_归档_第二轮\\B02_第二轮执行\\05_图片识别汇总_第二轮.md",
+      "sha256": "bb64b254809c33b08eccadb995a6b3aa5651c01a4e3c6dfbb75cfc5aacedc48f",
+      "size": 1139
+    },
+    {
+      "file": "A02_归档_第二轮\\B02_第二轮执行\\06_回填内容草稿_第二轮.md",
+      "sha256": "e35150df89875146196931595b1680b98ef5aa6dab08dab5b416ab76adbdba01",
+      "size": 1941
+    },
+    {
+      "file": "A02_归档_第二轮\\B02_第二轮执行\\07_docx自动回填_全内容区策略.py",
+      "sha256": "26d16bd9e1a4553989eeed7b095de614065f84e17c09b0e40b77517abd708cef",
+      "size": 11434
+    },
+    {
+      "file": "A02_归档_第二轮\\B02_第二轮执行\\08_写入审计.json",
+      "sha256": "655a70b5060c10ef7dcbe9e25f8eab589518d6564c7d2ced089feccaedbb3358",
+      "size": 21473
+    },
+    {
+      "file": "A02_归档_第二轮\\B02_第二轮执行\\09_结果验证报告.txt",
+      "sha256": "e22a243ec42cef8458503e25e2e3844447bbd2359b836e6002cd7243f6fb46dd",
+      "size": 12233
+    },
+    {
+      "file": "A02_归档_第二轮\\B02_第二轮执行\\10_通用流程SOP_系统化方案_第二轮强化版.md",
+      "sha256": "6fced877bbbd7c9e9a4521887252a426a25c43011a04ef388fc2f4268da96e63",
+      "size": 3109
+    },
+    {
+      "file": "A02_归档_第二轮\\B02_第二轮执行\\11_交付清单_第二轮.md",
+      "sha256": "424d098a6950278606ddd109d1bc9a529244110b21a6960d9d2cc685fd1d1f90",
+      "size": 951
+    }
+  ]
+}

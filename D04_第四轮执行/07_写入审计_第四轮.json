@@ -1,0 +1,1893 @@
+[
+  {
+    "table": 0,
+    "row": 2,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "Unit 2 Stay Healthy"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 5,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "How do we take care of ourselves?"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 6,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "本单元围绕健康与安全主题，聚焦病症表达、建议表达、反身代词、安全阅读与情境写作，强调语言学习与健康素养融合。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 7,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "学生熟悉健康话题但表达链条（症状-原因-建议）不完整，需通过分层任务和场景对话提升准确与连贯。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 8,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "课堂具备音视频与任务单支持，可开展听说读写整合活动、小组协作及展示互评。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "对接英语核心素养：在真实健康情境中提升语言能力、思维品质与学习能力。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 12,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "学情特征：能力差异明显；建议采用分层作业、同伴互助和过程性评价保障达成。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 14,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "单元主题大观念：健康需要主动管理与科学应对。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 15,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "单元语言大观念：用症状描述+建议表达+语法支撑实现有效沟通。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 18,
+    "cells": [
+      {
+        "semantic": "goal",
+        "col": 0,
+        "text": "目标1"
+      },
+      {
+        "semantic": "text",
+        "col": 4,
+        "text": "能识别并描述常见病症与身体状态。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 19,
+    "cells": [
+      {
+        "semantic": "goal",
+        "col": 0,
+        "text": "目标2"
+      },
+      {
+        "semantic": "text",
+        "col": 4,
+        "text": "能在情境中提出建议并说明理由。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 20,
+    "cells": [
+      {
+        "semantic": "goal",
+        "col": 0,
+        "text": "目标3"
+      },
+      {
+        "semantic": "text",
+        "col": 4,
+        "text": "能正确运用should/could及反身代词。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 21,
+    "cells": [
+      {
+        "semantic": "goal",
+        "col": 0,
+        "text": "目标4"
+      },
+      {
+        "semantic": "text",
+        "col": 4,
+        "text": "能读懂安全与健康语篇并复述要点。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 22,
+    "cells": [
+      {
+        "semantic": "goal",
+        "col": 0,
+        "text": "目标5"
+      },
+      {
+        "semantic": "text",
+        "col": 4,
+        "text": "能完成情境写作并进行口头表达。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 25,
+    "cells": [
+      {
+        "semantic": "target",
+        "col": 0,
+        "text": "病症识别"
+      },
+      {
+        "semantic": "criteria",
+        "col": 2,
+        "text": "能准确描述至少6类病症"
+      },
+      {
+        "semantic": "method",
+        "col": 4,
+        "text": "词汇配对+听辨"
+      },
+      {
+        "semantic": "subject",
+        "col": 5,
+        "text": "教师+学生"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 26,
+    "cells": [
+      {
+        "semantic": "target",
+        "col": 0,
+        "text": "建议表达"
+      },
+      {
+        "semantic": "criteria",
+        "col": 2,
+        "text": "完成3轮健康建议对话"
+      },
+      {
+        "semantic": "method",
+        "col": 4,
+        "text": "角色扮演"
+      },
+      {
+        "semantic": "subject",
+        "col": 5,
+        "text": "教师+同伴"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 27,
+    "cells": [
+      {
+        "semantic": "target",
+        "col": 0,
+        "text": "语法运用"
+      },
+      {
+        "semantic": "criteria",
+        "col": 2,
+        "text": "should/could与反身代词使用准确"
+      },
+      {
+        "semantic": "method",
+        "col": 4,
+        "text": "语法任务"
+      },
+      {
+        "semantic": "subject",
+        "col": 5,
+        "text": "教师"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 28,
+    "cells": [
+      {
+        "semantic": "target",
+        "col": 0,
+        "text": "阅读理解"
+      },
+      {
+        "semantic": "criteria",
+        "col": 2,
+        "text": "能提取并复述关键信息"
+      },
+      {
+        "semantic": "method",
+        "col": 4,
+        "text": "阅读任务单"
+      },
+      {
+        "semantic": "subject",
+        "col": 5,
+        "text": "教师+小组"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 29,
+    "cells": [
+      {
+        "semantic": "target",
+        "col": 0,
+        "text": "综合表达"
+      },
+      {
+        "semantic": "criteria",
+        "col": 2,
+        "text": "完成情境写作并表达清晰"
+      },
+      {
+        "semantic": "method",
+        "col": 4,
+        "text": "写作+展示"
+      },
+      {
+        "semantic": "subject",
+        "col": 5,
+        "text": "教师+同伴+自评"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 31,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 1"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Section A (1a-2c/2d)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 32,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 2"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Section A (3a-3d)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 33,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 3"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Grammar Focus (4a-4c/4d)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 34,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 4"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Section B (1a-1d/1e)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 35,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 5"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Vocabulary in Use (2a-2c)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 36,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 6"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Section B (3a-3c)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 38,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "单元项目作业：完成健康主题任务单（可选展示）。单元测试题：1) 词汇选择；2) 情景对话补全；3) should/could语法填空；4) 反身代词填空；5) 阅读理解（A Cooking Accident）；6) 建议表达任务；7) 60-80词健康短文。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 41,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 3,
+        "text": "Period 1: Section A (1a-2c/2d)"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 3,
+        "text": "What: 病症词汇与建议表达入门。 Why: 建立健康沟通基础。 How: 词汇匹配+听力提取+结对对话。"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 6,
+    "cells": [
+      {
+        "semantic": "unit_goal",
+        "col": 0,
+        "text": "目标1、2"
+      },
+      {
+        "semantic": "align_goal",
+        "col": 5,
+        "text": "病症识别与建议表达"
+      },
+      {
+        "semantic": "lesson_goal",
+        "col": 8,
+        "text": "能在对话中描述问题并提出建议"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标1 病症识别"
+      },
+      {
+        "semantic": "criteria",
+        "col": 4,
+        "text": "6类病症匹配正确"
+      },
+      {
+        "semantic": "method",
+        "col": 6,
+        "text": "配对任务"
+      },
+      {
+        "semantic": "subject",
+        "col": 7,
+        "text": "教师"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标2 听力提取"
+      },
+      {
+        "semantic": "criteria",
+        "col": 4,
+        "text": "提取问题与原因准确"
+      },
+      {
+        "semantic": "method",
+        "col": 6,
+        "text": "听力填表"
+      },
+      {
+        "semantic": "subject",
+        "col": 7,
+        "text": "教师+同伴"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 11,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标3 建议表达"
+      },
+      {
+        "semantic": "criteria",
+        "col": 4,
+        "text": "完成2轮建议对话"
+      },
+      {
+        "semantic": "method",
+        "col": 6,
+        "text": "结对对练"
+      },
+      {
+        "semantic": "subject",
+        "col": 7,
+        "text": "同伴"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 14,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "识别病症"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "组织图片导入与词汇匹配"
+      },
+      {
+        "semantic": "student",
+        "col": 5,
+        "text": "完成匹配并口头描述"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "即时纠错"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 17,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "提取建议信息"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "播放听力并引导填表"
+      },
+      {
+        "semantic": "student",
+        "col": 5,
+        "text": "记录健康问题与建议"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "同伴核对"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 20,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "输出建议对话"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "提供句型支架并巡视"
+      },
+      {
+        "semantic": "student",
+        "col": 5,
+        "text": "角色扮演并展示"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "量规评价"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 22,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "完成病症识别、建议理解与基础对话输出。"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 24,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "What's wrong? / I have... / You should..."
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 26,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 完成词汇与听力任务单。\nExtended: 写3组健康建议对话并录音。"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 3,
+        "text": "Period 2: Section A (3a-3d)"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 3,
+        "text": "What: 就医对话语篇。 Why: 强化问诊与建议沟通。 How: 阅读提取+听说复现+情境创编。"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 6,
+    "cells": [
+      {
+        "semantic": "unit_goal",
+        "col": 0,
+        "text": "目标2、4"
+      },
+      {
+        "semantic": "align_goal",
+        "col": 5,
+        "text": "问诊语篇理解"
+      },
+      {
+        "semantic": "lesson_goal",
+        "col": 7,
+        "text": "能完成医患情境对话"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 8,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标1 信息提取"
+      },
+      {
+        "semantic": "criteria",
+        "col": 4,
+        "text": "症状与建议记录完整"
+      },
+      {
+        "semantic": "method",
+        "col": 6,
+        "text": "阅读任务"
+      },
+      {
+        "semantic": "subject",
+        "col": 9,
+        "text": "教师"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标2 对话复现"
+      },
+      {
+        "semantic": "criteria",
+        "col": 4,
+        "text": "句型使用准确"
+      },
+      {
+        "semantic": "method",
+        "col": 6,
+        "text": "角色扮演"
+      },
+      {
+        "semantic": "subject",
+        "col": 9,
+        "text": "同伴"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标3 创编表达"
+      },
+      {
+        "semantic": "criteria",
+        "col": 4,
+        "text": "能迁移到新情境"
+      },
+      {
+        "semantic": "method",
+        "col": 6,
+        "text": "小组展示"
+      },
+      {
+        "semantic": "subject",
+        "col": 9,
+        "text": "教师+小组"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 13,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "理解就医语篇"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "引导定位症状与诊断信息"
+      },
+      {
+        "semantic": "student",
+        "col": 5,
+        "text": "完成信息表"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 8,
+        "text": "提问反馈"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 16,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "复现对话结构"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "示范问诊语言框架"
+      },
+      {
+        "semantic": "student",
+        "col": 5,
+        "text": "分角色复现"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 8,
+        "text": "同伴互评"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 19,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "迁移输出"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "提供新病例情境"
+      },
+      {
+        "semantic": "student",
+        "col": 5,
+        "text": "创编医患对话"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 8,
+        "text": "课堂展示"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 21,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "能够在就医情境中进行较完整交流。"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 22,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "How are you feeling? / What should I do?"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 23,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 完成3b信息表与对话填空。\nExtended: 自拟病例并写医患对话。"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 2,
+        "text": "Period 3: Grammar Focus (4a-4c/4d)"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 2,
+        "text": "What: should/could与反身代词。 Why: 提高表达准确度。 How: 规则归纳+分层练习+游戏应用。"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 6,
+    "cells": [
+      {
+        "semantic": "unit_goal",
+        "col": 0,
+        "text": "目标3"
+      },
+      {
+        "semantic": "align_goal",
+        "col": 5,
+        "text": "语法规则掌握"
+      },
+      {
+        "semantic": "lesson_goal",
+        "col": 6,
+        "text": "能在语境中正确使用目标结构"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 8,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标1 规则识别"
+      },
+      {
+        "semantic": "criteria",
+        "col": 3,
+        "text": "能解释结构与功能"
+      },
+      {
+        "semantic": "method",
+        "col": 5,
+        "text": "语法发现"
+      },
+      {
+        "semantic": "subject",
+        "col": 8,
+        "text": "教师"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标2 句子应用"
+      },
+      {
+        "semantic": "criteria",
+        "col": 3,
+        "text": "填空与改错正确"
+      },
+      {
+        "semantic": "method",
+        "col": 5,
+        "text": "练习单"
+      },
+      {
+        "semantic": "subject",
+        "col": 8,
+        "text": "教师"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标3 口头迁移"
+      },
+      {
+        "semantic": "criteria",
+        "col": 3,
+        "text": "口语任务使用准确"
+      },
+      {
+        "semantic": "method",
+        "col": 5,
+        "text": "情境对话"
+      },
+      {
+        "semantic": "subject",
+        "col": 8,
+        "text": "同伴"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 13,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "归纳语法规则"
+      },
+      {
+        "semantic": "teacher",
+        "col": 1,
+        "text": "组织例句观察与总结"
+      },
+      {
+        "semantic": "student",
+        "col": 4,
+        "text": "记录规则并举例"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "板演检查"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 16,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "完成分层练习"
+      },
+      {
+        "semantic": "teacher",
+        "col": 1,
+        "text": "投放A/B层题目"
+      },
+      {
+        "semantic": "student",
+        "col": 5,
+        "text": "独立完成并互改"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "错因讲评"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 19,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "语法迁移表达"
+      },
+      {
+        "semantic": "teacher",
+        "col": 1,
+        "text": "设置病症情境"
+      },
+      {
+        "semantic": "student",
+        "col": 5,
+        "text": "完成建议类对话"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "同伴评分"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 21,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "语法知识可支撑真实健康表达。"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 22,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "should/could + reflexive pronouns"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 23,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 4a-4c巩固题。\nExtended: 完成4d创意表演并写反思句。"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 2,
+        "text": "Period 4: Section B (1a-1d/1e)"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 2,
+        "text": "What: A Cooking Accident阅读。 Why: 培养安全意识。 How: 排序复述+讨论迁移。"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 6,
+    "cells": [
+      {
+        "semantic": "unit_goal",
+        "col": 0,
+        "text": "目标4"
+      },
+      {
+        "semantic": "align_goal",
+        "col": 4,
+        "text": "安全阅读理解"
+      },
+      {
+        "semantic": "lesson_goal",
+        "col": 6,
+        "text": "能复述并提出安全建议"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 8,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标1 信息提取"
+      },
+      {
+        "semantic": "criteria",
+        "col": 3,
+        "text": "事件顺序正确"
+      },
+      {
+        "semantic": "method",
+        "col": 5,
+        "text": "阅读排序"
+      },
+      {
+        "semantic": "subject",
+        "col": 7,
+        "text": "教师"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标2 复述表达"
+      },
+      {
+        "semantic": "criteria",
+        "col": 3,
+        "text": "因果链清晰"
+      },
+      {
+        "semantic": "method",
+        "col": 5,
+        "text": "口头复述"
+      },
+      {
+        "semantic": "subject",
+        "col": 7,
+        "text": "同伴"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标3 安全迁移"
+      },
+      {
+        "semantic": "criteria",
+        "col": 3,
+        "text": "提出2条可执行建议"
+      },
+      {
+        "semantic": "method",
+        "col": 5,
+        "text": "讨论汇报"
+      },
+      {
+        "semantic": "subject",
+        "col": 7,
+        "text": "教师+小组"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 13,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "理解事故场景"
+      },
+      {
+        "semantic": "teacher",
+        "col": 1,
+        "text": "引导看图与预测"
+      },
+      {
+        "semantic": "student",
+        "col": 4,
+        "text": "描述并猜测"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "口头反馈"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 16,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "提取关键信息"
+      },
+      {
+        "semantic": "teacher",
+        "col": 1,
+        "text": "组织精读与证据定位"
+      },
+      {
+        "semantic": "student",
+        "col": 4,
+        "text": "完成排序与摘要"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "同伴核查"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 19,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "形成安全建议"
+      },
+      {
+        "semantic": "teacher",
+        "col": 1,
+        "text": "组织1e讨论"
+      },
+      {
+        "semantic": "student",
+        "col": 4,
+        "text": "提出家庭安全建议"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "量规评价"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 21,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "能从事故语篇迁移到家庭安全建议。"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 22,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "What should we do to stay safe?"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 23,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 完成1c/1d。\nExtended: 完成1e讨论记录并写安全倡议。"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "Period 5: Vocabulary in Use (2a-2c)"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "What: 词缀与健康语境词汇。 Why: 提升词汇迁移与表达精度。 How: 构词训练+语篇填空。"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 6,
+    "cells": [
+      {
+        "semantic": "unit_goal",
+        "col": 0,
+        "text": "目标1、3"
+      },
+      {
+        "semantic": "align_goal",
+        "col": 4,
+        "text": "词汇与语法融合"
+      },
+      {
+        "semantic": "lesson_goal",
+        "col": 7,
+        "text": "能在语境中准确使用词汇"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 8,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标1 构词理解"
+      },
+      {
+        "semantic": "criteria",
+        "col": 3,
+        "text": "词缀归类正确"
+      },
+      {
+        "semantic": "method",
+        "col": 5,
+        "text": "2a表格任务"
+      },
+      {
+        "semantic": "subject",
+        "col": 8,
+        "text": "教师"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标2 句子运用"
+      },
+      {
+        "semantic": "criteria",
+        "col": 3,
+        "text": "2b选词准确"
+      },
+      {
+        "semantic": "method",
+        "col": 5,
+        "text": "句子填空"
+      },
+      {
+        "semantic": "subject",
+        "col": 8,
+        "text": "教师"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "目标3 语篇迁移"
+      },
+      {
+        "semantic": "criteria",
+        "col": 3,
+        "text": "2c语篇连贯"
+      },
+      {
+        "semantic": "method",
+        "col": 5,
+        "text": "语篇填空"
+      },
+      {
+        "semantic": "subject",
+        "col": 8,
+        "text": "教师+同伴"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 13,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "掌握词缀规律"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "讲解-ache/-less/-self"
+      },
+      {
+        "semantic": "student",
+        "col": 4,
+        "text": "完成分类并举例"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 6,
+        "text": "课堂抽查"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 16,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "句子层应用"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "组织2b纠错讲评"
+      },
+      {
+        "semantic": "student",
+        "col": 4,
+        "text": "完成并互改"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 8,
+        "text": "正确率统计"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 19,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "语篇层应用"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "引导2c情境理解"
+      },
+      {
+        "semantic": "student",
+        "col": 4,
+        "text": "完成语篇填空并复述"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 8,
+        "text": "口头复述"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 21,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "词汇与语法在语篇中实现融合应用。"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 22,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "suffixes + context use"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 23,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 完成2a-2c。\nExtended: 自拟5句健康语境句并同伴互改。"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "Period 6: Section B (3a-3c)"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "内容介绍：聚焦食物过敏场景阅读与医患问答写作，完成信息提取、对话构建与表达迁移。"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 6,
+    "cells": [
+      {
+        "semantic": "unit_goal",
+        "col": 0,
+        "text": "目标2、4、5"
+      },
+      {
+        "semantic": "align_goal",
+        "col": 4,
+        "text": "阅读+写作迁移"
+      },
+      {
+        "semantic": "lesson_goal",
+        "col": 6,
+        "text": "能完成3b笔记并写3c对话"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "信息提取"
+      },
+      {
+        "semantic": "member1",
+        "col": 3,
+        "text": "优"
+      },
+      {
+        "semantic": "member2",
+        "col": 4,
+        "text": "良"
+      },
+      {
+        "semantic": "member3",
+        "col": 5,
+        "text": "良"
+      },
+      {
+        "semantic": "member4",
+        "col": 7,
+        "text": "优"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "问答构建"
+      },
+      {
+        "semantic": "member1",
+        "col": 3,
+        "text": "良"
+      },
+      {
+        "semantic": "member2",
+        "col": 4,
+        "text": "优"
+      },
+      {
+        "semantic": "member3",
+        "col": 5,
+        "text": "良"
+      },
+      {
+        "semantic": "member4",
+        "col": 7,
+        "text": "良"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 11,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "语言准确"
+      },
+      {
+        "semantic": "member1",
+        "col": 3,
+        "text": "优"
+      },
+      {
+        "semantic": "member2",
+        "col": 4,
+        "text": "良"
+      },
+      {
+        "semantic": "member3",
+        "col": 5,
+        "text": "优"
+      },
+      {
+        "semantic": "member4",
+        "col": 7,
+        "text": "良"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 12,
+    "cells": [
+      {
+        "semantic": "dimension",
+        "col": 1,
+        "text": "迁移表达"
+      },
+      {
+        "semantic": "member1",
+        "col": 3,
+        "text": "良"
+      },
+      {
+        "semantic": "member2",
+        "col": 4,
+        "text": "优"
+      },
+      {
+        "semantic": "member3",
+        "col": 5,
+        "text": "良"
+      },
+      {
+        "semantic": "member4",
+        "col": 7,
+        "text": "优"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 15,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "导入过敏情境"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "引导3a阅读预测"
+      },
+      {
+        "semantic": "student",
+        "col": 3,
+        "text": "快速阅读获取主旨"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "任务单检查"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 16,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "完成3b笔记"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "指导提取问答要点"
+      },
+      {
+        "semantic": "student",
+        "col": 3,
+        "text": "整理医生提问与患者回应"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "阶段反馈"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 17,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "完成3c写作"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "提供对话框架与反馈"
+      },
+      {
+        "semantic": "student",
+        "col": 3,
+        "text": "写医患对话并同伴互改"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "互评记录"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 18,
+    "cells": [
+      {
+        "semantic": "objective",
+        "col": 0,
+        "text": "展示与总结"
+      },
+      {
+        "semantic": "teacher",
+        "col": 2,
+        "text": "组织展示与讲评"
+      },
+      {
+        "semantic": "student",
+        "col": 3,
+        "text": "口头展示并修订"
+      },
+      {
+        "semantic": "evaluation",
+        "col": 7,
+        "text": "展示评分"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 19,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "完成Section B(3a-3c)阅读到写作的迁移闭环。"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 20,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "allergy - symptom - advice - follow-up"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 21,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 完成3b与3c初稿。\nExtended: 优化对话并补充1段健康建议。"
+      }
+    ]
+  }
+]

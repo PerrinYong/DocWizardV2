@@ -1,0 +1,31 @@
+## unit goal vs genre check
+R18: goal=能识别并描述常见病症与身体状态。 || genre=听说课（1课时）
+R19: goal=能在情境中提出建议并说明理由。 || genre=对话课（1课时）
+R20: goal=能正确运用should/could及反身代词。 || genre=语法课（1课时）
+R21: goal=能读懂安全与健康语篇并复述要点。 || genre=阅读课（1课时）
+R22: goal=能完成情境写作并进行口头表达。 || genre=词汇写作整合课（2课时）
+
+## period split check
+R31: Period 1 | Section A (1a-2d)
+R32: Period 2 | Section A (3a-3d)
+R33: Period 3 | Grammar Focus (4a-4d)
+R34: Period 4 | Section B (1a-1e)
+R35: Period 5 | Vocabulary in Use (2a-2c)
+R36: Period 6 | Section B (3a-3c)
+
+## layered homework check
+T1 R26: Basic: 完成当课核心任务。 Extended: 完成拓展表达/写作任务。
+T2 R23: Basic: 完成当课核心任务。 Extended: 完成拓展表达/写作任务。
+T3 R23: Basic: 完成当课核心任务。 Extended: 完成拓展表达/写作任务。
+T4 R23: Basic: 完成当课核心任务。 Extended: 完成拓展表达/写作任务。
+T5 R23: Basic: 完成当课核心任务。 Extended: 完成拓展表达/写作任务。
+T6 R21: Basic: 完成当课核心任务。 Extended: 完成拓展表达/写作任务。
+
+## reflection blank check
+T1 R28=""
+
+## unit test check
+单元测试题：1)词汇选择 2)情景对话补全 3)should/could填空 4)反身代词填空 5)阅读理解 6)建议表达任务 7)60-80词短文。
+
+## summary
+fail_count=0

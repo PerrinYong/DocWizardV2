@@ -1,0 +1,41 @@
+{
+  "period_count": 6,
+  "periods": [
+    {
+      "period": 1,
+      "label": "Period 1",
+      "section": "Section A (1a-2c/2d)",
+      "enabled": true
+    },
+    {
+      "period": 2,
+      "label": "Period 2",
+      "section": "Section A (3a-3d)",
+      "enabled": true
+    },
+    {
+      "period": 3,
+      "label": "Period 3",
+      "section": "Grammar Focus (4a-4c/4d)",
+      "enabled": true
+    },
+    {
+      "period": 4,
+      "label": "Period 4",
+      "section": "Section B (1a-1d/1e)",
+      "enabled": true
+    },
+    {
+      "period": 5,
+      "label": "Period 5",
+      "section": "Vocabulary in Use (2a-2c)",
+      "enabled": true
+    },
+    {
+      "period": 6,
+      "label": "Period 6",
+      "section": "Section B (3a-3c)",
+      "enabled": true
+    }
+  ]
+}

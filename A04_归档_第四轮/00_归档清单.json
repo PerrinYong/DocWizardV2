@@ -1,0 +1,72 @@
+{
+  "archive_dir": "E:\\1-Projects\\DocWizardByAgent\\A04_归档_第四轮",
+  "archived_items": [
+    {
+      "source": "E:\\1-Projects\\DocWizardByAgent\\10_第四轮已填写_大单元教学设计.docx",
+      "target": "E:\\1-Projects\\DocWizardByAgent\\A04_归档_第四轮\\10_第四轮已填写_大单元教学设计.docx",
+      "type": "file"
+    },
+    {
+      "source": "E:\\1-Projects\\DocWizardByAgent\\D04_第四轮执行",
+      "target": "E:\\1-Projects\\DocWizardByAgent\\A04_归档_第四轮\\D04_第四轮执行",
+      "type": "dir"
+    }
+  ],
+  "file_hashes": [
+    {
+      "file": "A04_归档_第四轮\\10_第四轮已填写_大单元教学设计.docx",
+      "sha256": "20c1082c69908315693e9a7af12ad2c4a42a99a3fcdfdeaf69a1b7957da6461d",
+      "size": 39750
+    },
+    {
+      "file": "A04_归档_第四轮\\D04_第四轮执行\\01_动作日志.md",
+      "sha256": "1e4d5eb4c50c7c0a2d882e7299282caa3ef1c7582f881c86d494a86ae445fd0f",
+      "size": 2337
+    },
+    {
+      "file": "A04_归档_第四轮\\D04_第四轮执行\\02_输入文件清单.json",
+      "sha256": "1398e97148c73cea8ce1917416ad12a53a65d20eb2a97098dc5a0acd6b1a76fc",
+      "size": 1297
+    },
+    {
+      "file": "A04_归档_第四轮\\D04_第四轮执行\\03_模板结构摘要.txt",
+      "sha256": "d27878c410d98211dcc6f0f47d9f4f42fb04f9d0944f559f639a8040bc20f48c",
+      "size": 4933
+    },
+    {
+      "file": "A04_归档_第四轮\\D04_第四轮执行\\04_示例结构摘要.txt",
+      "sha256": "74480f66d6f3d1e46ea151d5aad0c985dbff601cf345314fe353a57de9803dc9",
+      "size": 75950
+    },
+    {
+      "file": "A04_归档_第四轮\\D04_第四轮执行\\05_第四轮回填方案.md",
+      "sha256": "844199d4e8b7db83076ee9e8c0c8cc4bc80329705ca650f353d8e8602fc52e11",
+      "size": 1265
+    },
+    {
+      "file": "A04_归档_第四轮\\D04_第四轮执行\\06_第四轮列头语义回填脚本.py",
+      "sha256": "8e8256f8d6bf174f3f7bd26ae3315df73184a4207e3bc5fce27ca7602c535264",
+      "size": 23420
+    },
+    {
+      "file": "A04_归档_第四轮\\D04_第四轮执行\\07_写入审计_第四轮.json",
+      "sha256": "5adbfca8961824f576f3ca47532a253a64657a0f0b0fa2814d534f7729d910fe",
+      "size": 36366
+    },
+    {
+      "file": "A04_归档_第四轮\\D04_第四轮执行\\08_结果验证报告.txt",
+      "sha256": "a3a6dd8217bd6bb20e4adb7bb74ef89dfe38b8f0b7edf8142165adf51e8d634e",
+      "size": 1443
+    },
+    {
+      "file": "A04_归档_第四轮\\D04_第四轮执行\\09_Agent结果归档_第四轮.md",
+      "sha256": "3a84063d575c15a3672b4ec21a37ce9f6871b082595954aca52b535045229274",
+      "size": 676
+    },
+    {
+      "file": "A04_归档_第四轮\\D04_第四轮执行\\10_交付清单_第四轮.md",
+      "sha256": "fe8a487988847e8af566183a0efa9419e1c76fe0f55ffc93bb58a26c6609abc4",
+      "size": 853
+    }
+  ]
+}

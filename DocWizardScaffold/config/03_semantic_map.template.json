@@ -1,0 +1,65 @@
+{
+  "word_table_mappings": [
+    {
+      "table_index": 0,
+      "name": "unit_overview",
+      "single_fields": [
+        {
+          "row": 2,
+          "semantic": "unit_title"
+        },
+        {
+          "row": 5,
+          "semantic": "big_question"
+        }
+      ],
+      "evaluation_block": {
+        "rows": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "columns": {
+          "target": 0,
+          "criteria": 2,
+          "method": 4,
+          "subject": 5
+        }
+      }
+    },
+    {
+      "table_index": 1,
+      "name": "period_1",
+      "evaluation_block": {
+        "rows": [
+          9,
+          10,
+          11
+        ],
+        "columns": {
+          "dimension": 1,
+          "criteria": 4,
+          "method": 6,
+          "subject": 7
+        }
+      },
+      "process_blocks": [
+        {
+          "row": 14,
+          "columns": {
+            "objective": 0,
+            "teacher": 2,
+            "student": 5,
+            "evaluation": 7
+          }
+        }
+      ]
+    }
+  ],
+  "merge_alias_strategy": {
+    "mode": "xml_signature",
+    "description": "Deduplicate merged aliases by tc.xml string instead of proxy object id"
+  }
+}

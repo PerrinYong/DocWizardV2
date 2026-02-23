@@ -1,0 +1,1635 @@
+[
+  {
+    "table": 0,
+    "row": 2,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "Unit 2 Stay Healthy"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 5,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "How do we take care of ourselves?"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 6,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "本单元围绕健康与安全，整合病症描述、建议表达、语法运用、阅读理解与情境写作。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 7,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "学生有生活经验但表达链条不完整，需通过支架任务提升“问题-建议-理由”表达。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 8,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "依托教材任务链与多媒体条件，组织听说读写整合与小组合作。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "对接核心素养：真实情境中的语言运用、思维发展与学习能力提升。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 12,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "学情差异较明显，采用分层任务与同伴支持保障达成。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 14,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "健康需要主动管理与科学应对。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 15,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "通过症状描述+建议表达+语法支撑实现有效沟通。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 18,
+    "cells": [
+      {
+        "semantic": "goal",
+        "col": 0,
+        "text": "能识别并描述常见病症与身体状态。"
+      },
+      {
+        "semantic": "genre",
+        "col": 4,
+        "text": "听说课（1课时）"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 19,
+    "cells": [
+      {
+        "semantic": "goal",
+        "col": 0,
+        "text": "能在情境中提出建议并说明理由。"
+      },
+      {
+        "semantic": "genre",
+        "col": 4,
+        "text": "对话课（1课时）"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 20,
+    "cells": [
+      {
+        "semantic": "goal",
+        "col": 0,
+        "text": "能正确运用should/could及反身代词。"
+      },
+      {
+        "semantic": "genre",
+        "col": 4,
+        "text": "语法课（1课时）"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 21,
+    "cells": [
+      {
+        "semantic": "goal",
+        "col": 0,
+        "text": "能读懂安全与健康语篇并复述要点。"
+      },
+      {
+        "semantic": "genre",
+        "col": 4,
+        "text": "阅读课（1课时）"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 22,
+    "cells": [
+      {
+        "semantic": "goal",
+        "col": 0,
+        "text": "能完成情境写作并进行口头表达。"
+      },
+      {
+        "semantic": "genre",
+        "col": 4,
+        "text": "词汇写作整合课（2课时）"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 25,
+    "cells": [
+      {
+        "semantic": "target",
+        "col": 0,
+        "text": "病症识别"
+      },
+      {
+        "semantic": "criteria",
+        "col": 2,
+        "text": "准确描述至少6类病症"
+      },
+      {
+        "semantic": "method",
+        "col": 4,
+        "text": "词汇配对+听辨"
+      },
+      {
+        "semantic": "subject",
+        "col": 5,
+        "text": "教师+学生"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 26,
+    "cells": [
+      {
+        "semantic": "target",
+        "col": 0,
+        "text": "建议表达"
+      },
+      {
+        "semantic": "criteria",
+        "col": 2,
+        "text": "完成3轮建议对话"
+      },
+      {
+        "semantic": "method",
+        "col": 4,
+        "text": "角色扮演"
+      },
+      {
+        "semantic": "subject",
+        "col": 5,
+        "text": "教师+同伴"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 27,
+    "cells": [
+      {
+        "semantic": "target",
+        "col": 0,
+        "text": "语法运用"
+      },
+      {
+        "semantic": "criteria",
+        "col": 2,
+        "text": "目标结构使用准确"
+      },
+      {
+        "semantic": "method",
+        "col": 4,
+        "text": "语法任务"
+      },
+      {
+        "semantic": "subject",
+        "col": 5,
+        "text": "教师"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 28,
+    "cells": [
+      {
+        "semantic": "target",
+        "col": 0,
+        "text": "阅读理解"
+      },
+      {
+        "semantic": "criteria",
+        "col": 2,
+        "text": "提取并复述关键信息"
+      },
+      {
+        "semantic": "method",
+        "col": 4,
+        "text": "阅读任务单"
+      },
+      {
+        "semantic": "subject",
+        "col": 5,
+        "text": "教师+小组"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 29,
+    "cells": [
+      {
+        "semantic": "target",
+        "col": 0,
+        "text": "综合表达"
+      },
+      {
+        "semantic": "criteria",
+        "col": 2,
+        "text": "完成情境写作与口头表达"
+      },
+      {
+        "semantic": "method",
+        "col": 4,
+        "text": "写作+展示"
+      },
+      {
+        "semantic": "subject",
+        "col": 5,
+        "text": "教师+同伴+自评"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 31,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 1"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Section A (1a-2d)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 32,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 2"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Section A (3a-3d)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 33,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 3"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Grammar Focus (4a-4d)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 34,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 4"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Section B (1a-1e)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 35,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 5"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Vocabulary in Use (2a-2c)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 36,
+    "cells": [
+      {
+        "semantic": "p",
+        "col": 0,
+        "text": "Period 6"
+      },
+      {
+        "semantic": "content",
+        "col": 3,
+        "text": "Section B (3a-3c)"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 38,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "单元测试题：1)词汇选择 2)情景对话补全 3)should/could填空 4)反身代词填空 5)阅读理解 6)建议表达任务 7)60-80词短文。"
+      }
+    ]
+  },
+  {
+    "table": 0,
+    "row": 41,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 3,
+        "text": "Period 1: Section A (1a-2d)"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 3,
+        "text": "What/Why/How：病症识别与建议表达入门。"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标1维度"
+      },
+      {
+        "semantic": "c",
+        "col": 4,
+        "text": "目标1达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 6,
+        "text": "目标1评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 7,
+        "text": "目标1评价主体"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标2维度"
+      },
+      {
+        "semantic": "c",
+        "col": 4,
+        "text": "目标2达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 6,
+        "text": "目标2评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 7,
+        "text": "目标2评价主体"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 11,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标3维度"
+      },
+      {
+        "semantic": "c",
+        "col": 4,
+        "text": "目标3达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 6,
+        "text": "目标3评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 7,
+        "text": "目标3评价主体"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 14,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 5,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 17,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 5,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 20,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 5,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 1,
+    "row": 26,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 完成当课核心任务。\nExtended: 完成拓展表达/写作任务。"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 3,
+        "text": "Period 2: Section A (3a-3d)"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 3,
+        "text": "What/Why/How：就医对话理解与情境复现。"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 8,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标1维度"
+      },
+      {
+        "semantic": "c",
+        "col": 4,
+        "text": "目标1达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 6,
+        "text": "目标1评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 9,
+        "text": "目标1评价主体"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标2维度"
+      },
+      {
+        "semantic": "c",
+        "col": 4,
+        "text": "目标2达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 6,
+        "text": "目标2评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 9,
+        "text": "目标2评价主体"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标3维度"
+      },
+      {
+        "semantic": "c",
+        "col": 4,
+        "text": "目标3达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 6,
+        "text": "目标3评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 9,
+        "text": "目标3评价主体"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 13,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 5,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 8,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 16,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 5,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 8,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 19,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 5,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 8,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 2,
+    "row": 23,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 完成当课核心任务。\nExtended: 完成拓展表达/写作任务。"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 2,
+        "text": "Period 3: Grammar Focus (4a-4d)"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 2,
+        "text": "What/Why/How：语法规则归纳与迁移应用。"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 8,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标1维度"
+      },
+      {
+        "semantic": "c",
+        "col": 3,
+        "text": "目标1达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 5,
+        "text": "目标1评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 8,
+        "text": "目标1评价主体"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标2维度"
+      },
+      {
+        "semantic": "c",
+        "col": 3,
+        "text": "目标2达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 5,
+        "text": "目标2评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 8,
+        "text": "目标2评价主体"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标3维度"
+      },
+      {
+        "semantic": "c",
+        "col": 3,
+        "text": "目标3达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 5,
+        "text": "目标3评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 8,
+        "text": "目标3评价主体"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 13,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 1,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 4,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 16,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 1,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 5,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 19,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 1,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 5,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 3,
+    "row": 23,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 完成当课核心任务。\nExtended: 完成拓展表达/写作任务。"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 2,
+        "text": "Period 4: Section B (1a-1e)"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 2,
+        "text": "What/Why/How：安全阅读与建议迁移。"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 8,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标1维度"
+      },
+      {
+        "semantic": "c",
+        "col": 3,
+        "text": "目标1达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 5,
+        "text": "目标1评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 7,
+        "text": "目标1评价主体"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标2维度"
+      },
+      {
+        "semantic": "c",
+        "col": 3,
+        "text": "目标2达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 5,
+        "text": "目标2评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 7,
+        "text": "目标2评价主体"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标3维度"
+      },
+      {
+        "semantic": "c",
+        "col": 3,
+        "text": "目标3达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 5,
+        "text": "目标3评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 7,
+        "text": "目标3评价主体"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 13,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 1,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 4,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 16,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 1,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 4,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 19,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 1,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 4,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 4,
+    "row": 23,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 完成当课核心任务。\nExtended: 完成拓展表达/写作任务。"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "Period 5: Vocabulary in Use (2a-2c)"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "What/Why/How：词汇构词与语境应用。"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 8,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标1维度"
+      },
+      {
+        "semantic": "c",
+        "col": 3,
+        "text": "目标1达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 5,
+        "text": "目标1评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 8,
+        "text": "目标1评价主体"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标2维度"
+      },
+      {
+        "semantic": "c",
+        "col": 3,
+        "text": "目标2达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 5,
+        "text": "目标2评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 8,
+        "text": "目标2评价主体"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "目标3维度"
+      },
+      {
+        "semantic": "c",
+        "col": 3,
+        "text": "目标3达成标准"
+      },
+      {
+        "semantic": "m",
+        "col": 5,
+        "text": "目标3评价方式"
+      },
+      {
+        "semantic": "s",
+        "col": 8,
+        "text": "目标3评价主体"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 13,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 4,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 6,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 16,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 4,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 8,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 19,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 4,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 8,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 5,
+    "row": 23,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 完成当课核心任务。\nExtended: 完成拓展表达/写作任务。"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 1,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "Period 6: Section B (3a-3c)"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 3,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 1,
+        "text": "内容介绍：过敏场景阅读与问答写作。"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 9,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "评价内容1"
+      },
+      {
+        "semantic": "a",
+        "col": 3,
+        "text": "优"
+      },
+      {
+        "semantic": "b",
+        "col": 4,
+        "text": "良"
+      },
+      {
+        "semantic": "c",
+        "col": 5,
+        "text": "良"
+      },
+      {
+        "semantic": "s",
+        "col": 7,
+        "text": "优"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 10,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "评价内容2"
+      },
+      {
+        "semantic": "a",
+        "col": 3,
+        "text": "优"
+      },
+      {
+        "semantic": "b",
+        "col": 4,
+        "text": "良"
+      },
+      {
+        "semantic": "c",
+        "col": 5,
+        "text": "良"
+      },
+      {
+        "semantic": "s",
+        "col": 7,
+        "text": "优"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 11,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "评价内容3"
+      },
+      {
+        "semantic": "a",
+        "col": 3,
+        "text": "优"
+      },
+      {
+        "semantic": "b",
+        "col": 4,
+        "text": "良"
+      },
+      {
+        "semantic": "c",
+        "col": 5,
+        "text": "良"
+      },
+      {
+        "semantic": "s",
+        "col": 7,
+        "text": "优"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 12,
+    "cells": [
+      {
+        "semantic": "d",
+        "col": 1,
+        "text": "评价内容4"
+      },
+      {
+        "semantic": "a",
+        "col": 3,
+        "text": "优"
+      },
+      {
+        "semantic": "b",
+        "col": 4,
+        "text": "良"
+      },
+      {
+        "semantic": "c",
+        "col": 5,
+        "text": "良"
+      },
+      {
+        "semantic": "s",
+        "col": 7,
+        "text": "优"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 15,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 3,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 16,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 3,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 17,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 3,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 18,
+    "cells": [
+      {
+        "semantic": "o",
+        "col": 0,
+        "text": "教学目标任务"
+      },
+      {
+        "semantic": "t",
+        "col": 2,
+        "text": "教师组织活动"
+      },
+      {
+        "semantic": "stu",
+        "col": 3,
+        "text": "学生活动产出"
+      },
+      {
+        "semantic": "e",
+        "col": 7,
+        "text": "学习评价反馈"
+      }
+    ]
+  },
+  {
+    "table": 6,
+    "row": 21,
+    "cells": [
+      {
+        "semantic": "single",
+        "col": 0,
+        "text": "Basic: 完成当课核心任务。\nExtended: 完成拓展表达/写作任务。"
+      }
+    ]
+  }
+]

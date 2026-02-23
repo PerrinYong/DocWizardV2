@@ -1,0 +1,39 @@
+{
+  "fail_closed": true,
+  "gates": [
+    {
+      "id": "G1_structure",
+      "description": "Output file opens and template structure preserved",
+      "severity": "critical",
+      "enabled": true
+    },
+    {
+      "id": "G2_semantic_non_empty",
+      "description": "Required semantic columns are non-empty",
+      "severity": "critical",
+      "enabled": true
+    },
+    {
+      "id": "G3_no_row_broadcast",
+      "description": "Semantic columns in same row must not all be identical",
+      "severity": "critical",
+      "enabled": true
+    },
+    {
+      "id": "G4_reflection_blank",
+      "description": "Reflection content row stays blank when required",
+      "severity": "high",
+      "enabled": true
+    },
+    {
+      "id": "G5_requirements_coverage",
+      "description": "All explicit requirements are present (period split, exclusions, unit test)",
+      "severity": "critical",
+      "enabled": true
+    }
+  ],
+  "acceptance": {
+    "max_critical_failures": 0,
+    "max_high_failures": 0
+  }
+}

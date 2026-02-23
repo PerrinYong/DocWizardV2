@@ -1,0 +1,82 @@
+{
+  "archive_dir": "E:\\1-Projects\\DocWizardByAgent\\A03_归档_第三轮",
+  "archived_items": [
+    {
+      "source": "E:\\1-Projects\\DocWizardByAgent\\09_第三轮已填写_大单元教学设计.docx",
+      "target": "E:\\1-Projects\\DocWizardByAgent\\A03_归档_第三轮\\09_第三轮已填写_大单元教学设计.docx",
+      "type": "file"
+    },
+    {
+      "source": "E:\\1-Projects\\DocWizardByAgent\\C03_第三轮执行",
+      "target": "E:\\1-Projects\\DocWizardByAgent\\A03_归档_第三轮\\C03_第三轮执行",
+      "type": "dir"
+    }
+  ],
+  "file_hashes": [
+    {
+      "file": "A03_归档_第三轮\\09_第三轮已填写_大单元教学设计.docx",
+      "sha256": "8d0ce516c56eaed5d1b41398aeb7defcfeeef686dc856819183ff64bfb66b42d",
+      "size": 39848
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\01_动作日志.md",
+      "sha256": "7b6705213ac99fc19ca89458b64958b8d1d231cb737cdd1916b97a41fb2b2ad9",
+      "size": 2940
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\02_模板行列语义基线.json",
+      "sha256": "5f2032fb085aa85234b3d55bd0cc88ef244e6374b3ecc03d0e13cc4541db86ef",
+      "size": 54638
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\03_列头命中分析.json",
+      "sha256": "47b93ee0f03cd7dbc87c5a77983944b04bb11e54d1f8af654a054ab17b6c6be9",
+      "size": 9428
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\04_列头驱动回填脚本.py",
+      "sha256": "f99df2251eda0b177f2977ee2f512386fc67338e12e3176436e7c96b19223b18",
+      "size": 21526
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\05_写入审计_列头驱动.json",
+      "sha256": "430adf091ef7da4d4ed0d4602ca8725ab2e24d15e989cb542c00cc75e8931757",
+      "size": 34414
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\06_列级差异验证报告.txt",
+      "sha256": "7f658fb3035ac4561bc894d2234722d6949a1a9112e0f0f42d017c076a469ab1",
+      "size": 4765
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\07_Agent结果归档_第三轮.md",
+      "sha256": "ed6b85a08ff96789b02000448589023458b087ccbd47a4dbd8782761857f13e4",
+      "size": 828
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\08_执行计划优化说明.md",
+      "sha256": "73331f7168af6a250f8ba1f85c5d8844c80d75b03fde4640c00dccb716b2cea8",
+      "size": 828
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\09_通用流程SOP_列头语义驱动版.md",
+      "sha256": "a7162b242d81592a87fb0c749db84772e1c5cf0837bd13eb21e1544ff1788510",
+      "size": 1663
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\10_交付清单_第三轮.md",
+      "sha256": "40d88da6efa0911f3d81f14eecd5939a933210e84eff01ab8217b871f6b7dac6",
+      "size": 884
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\11_三轮流程差异分析与通用执行流程.md",
+      "sha256": "ea8b87b21562d45d0588a1abaecb5a827949f8048c0acb5fb8c2ed3f3c58db61",
+      "size": 4710
+    },
+    {
+      "file": "A03_归档_第三轮\\C03_第三轮执行\\12_通用执行流程_最终版（跨领域）.md",
+      "sha256": "67c28d35566c9be8114852fd7ca6c8bb12fb948505b54d03564f463a34d47d9e",
+      "size": 3309
+    }
+  ]
+}

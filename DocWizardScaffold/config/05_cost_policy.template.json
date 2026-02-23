@@ -1,0 +1,23 @@
+{
+  "routing": {
+    "text_first": true,
+    "ocr_first_for_images": true,
+    "vision_llm_only_for_low_confidence": true,
+    "low_confidence_threshold": 0.78
+  },
+  "retry_policy": {
+    "same_model_retries": 1,
+    "escalate_on_failure": true,
+    "max_escalations": 1
+  },
+  "cache": {
+    "enable_template_parse_cache": true,
+    "enable_evidence_cache": true,
+    "cache_ttl_hours": 72
+  },
+  "human_review": {
+    "new_template_review_rate": 1.0,
+    "stable_template_review_rate": 0.1,
+    "mandatory_review_on_critical_gate_fail": true
+  }
+}

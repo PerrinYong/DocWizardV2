@@ -1,0 +1,62 @@
+{
+  "archive_dir": "E:\\1-Projects\\DocWizardByAgent\\A01_归档_第一轮",
+  "archived_items": [
+    {
+      "source": "E:\\1-Projects\\DocWizardByAgent\\07_已填写_大单元教学设计.docx",
+      "target": "E:\\1-Projects\\DocWizardByAgent\\A01_归档_第一轮\\07_已填写_大单元教学设计.docx",
+      "type": "file"
+    },
+    {
+      "source": "E:\\1-Projects\\DocWizardByAgent\\01_worklog",
+      "target": "E:\\1-Projects\\DocWizardByAgent\\A01_归档_第一轮\\01_worklog",
+      "type": "dir"
+    }
+  ],
+  "file_hashes": [
+    {
+      "file": "A01_归档_第一轮\\01_worklog\\01_动作日志.md",
+      "sha256": "2ac7e29cb1d77776455a319271d9e6328c3cfa92b478ff95bb60cd3620a16a41",
+      "size": 4370
+    },
+    {
+      "file": "A01_归档_第一轮\\01_worklog\\02_docx结构提取.txt",
+      "sha256": "6664b33ed7efa9e98384ef12fa16894f2239e0f23cb2a41ca744e656a3baab0b",
+      "size": 37712
+    },
+    {
+      "file": "A01_归档_第一轮\\01_worklog\\03_图片识别汇总.md",
+      "sha256": "7c51e684003c9aada8ef8eac5a2890eab297557f3f47edf486dd0b93f9b9b129",
+      "size": 1472
+    },
+    {
+      "file": "A01_归档_第一轮\\01_worklog\\04_回填内容草稿.md",
+      "sha256": "82d89f17bf50124784d2bf28bf80d519961460ee3acbddb870a34c24c1d879f6",
+      "size": 4626
+    },
+    {
+      "file": "A01_归档_第一轮\\01_worklog\\05_docx自动回填.py",
+      "sha256": "908816b00ff94c3ac78b313ea52e8eb621b57edf7d5772a6345966103c32e1b4",
+      "size": 12316
+    },
+    {
+      "file": "A01_归档_第一轮\\01_worklog\\06_回填结果抽查.txt",
+      "sha256": "70aadbb55d4d911638f51bb109c8b0cc9f0e204962655158c994c639f857ddcb",
+      "size": 8787
+    },
+    {
+      "file": "A01_归档_第一轮\\01_worklog\\07_Agent结果归档.md",
+      "sha256": "76aa12dd4a01b221734c8d29d410c8ee30ef26f5e60a8a0ce675ad189d5f3c94",
+      "size": 978
+    },
+    {
+      "file": "A01_归档_第一轮\\01_worklog\\08_通用流程SOP_图文回填WordExcel.md",
+      "sha256": "f94f5f6049e1e66f1fead60914a1efece2c3b2266a1338c05d778a81c7c13320",
+      "size": 2907
+    },
+    {
+      "file": "A01_归档_第一轮\\07_已填写_大单元教学设计.docx",
+      "sha256": "63759b94bcbd34fd9d7470449161efa3f0abb848350f2aac568a635bbe127420",
+      "size": 44753
+    }
+  ]
+}

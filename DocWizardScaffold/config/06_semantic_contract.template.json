@@ -1,0 +1,19 @@
+{
+  "semantic_contracts": [
+    {
+      "name": "unit_goal_vs_text_type",
+      "description": "Unit goal content column must contain objective statements; adjacent text-type column must contain lesson/text type pointers.",
+      "table_index": 0,
+      "rows": [18, 19, 20, 21, 22],
+      "columns": {
+        "goal_content": 0,
+        "text_type": 4
+      },
+      "rules": {
+        "goal_must_not_start_with": ["目标1", "目标2", "目标3", "目标4", "目标5"],
+        "text_type_must_contain_any": ["课", "语篇", "课时"]
+      },
+      "severity": "critical"
+    }
+  ]
+}

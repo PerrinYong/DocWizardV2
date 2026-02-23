@@ -1,0 +1,31 @@
+{
+  "project_name": "doc-fill-project",
+  "run_id": "R001",
+  "language": "zh-CN",
+  "domain": "education",
+  "input": {
+    "template_file": "大单元教学设计模板.docx",
+    "reference_files": [
+      "Weixin Image_20260220142726_53_97.jpg",
+      "Weixin Image_20260220142731_54_97.jpg"
+    ],
+    "example_files": [
+      "4 Unit 4 Amazing Plants and Animals.docx"
+    ]
+  },
+  "output": {
+    "filled_file": "output_filled.docx",
+    "audit_file": "write_audit.json",
+    "validation_file": "validation_report.txt"
+  },
+  "constraints": {
+    "title": "Unit 2 Stay Healthy",
+    "exclude_sections": [
+      "Project",
+      "Reading Plus"
+    ],
+    "must_include_layered_homework": true,
+    "keep_reflection_blank": true,
+    "must_include_unit_test": true
+  }
+}

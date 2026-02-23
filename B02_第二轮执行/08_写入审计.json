@@ -1,0 +1,901 @@
+{
+  "table_0": [
+    {
+      "row": 2,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "UNIT 2 Stay Healthy（保持健康）"
+    },
+    {
+      "row": 5,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "How do we take care of ourselves?"
+    },
+    {
+      "row": 6,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "本单元围绕健康与安全主题，整合病症识别、建议表达、反身代词、阅读与项目学习，形成学用结合闭环。"
+    },
+    {
+      "row": 7,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "学生有生活经验但表达链条不完整，需通过情境问答、角色扮演与支架任务提升表达质量。"
+    },
+    {
+      "row": 8,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "依托教材任务链和多媒体条件，组织听说读写整合活动与小组协作学习。"
+    },
+    {
+      "row": 10,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "对接核心素养导向，在真实健康情境中发展语言能力、思维品质、文化意识和学习能力。"
+    },
+    {
+      "row": 12,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "班级内部水平差异明显，采用分层任务与同伴支持，提高全体参与与达成率。"
+    },
+    {
+      "row": 14,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "健康来自主动管理：科学认知、及时应对与长期习惯共同作用。"
+    },
+    {
+      "row": 15,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "语言大观念：症状描述 + 建议表达（should/could/shouldn't）+ 反身代词实现有效沟通。"
+    },
+    {
+      "row": 18,
+      "written_cols": [
+        0,
+        4
+      ],
+      "written_col_count": 2,
+      "text_preview": "1) 能识别并描述常见病症与身体状态。"
+    },
+    {
+      "row": 19,
+      "written_cols": [
+        0,
+        4
+      ],
+      "written_col_count": 2,
+      "text_preview": "2) 能在情境中提出建议并说明理由。"
+    },
+    {
+      "row": 20,
+      "written_cols": [
+        0,
+        4
+      ],
+      "written_col_count": 2,
+      "text_preview": "3) 能正确使用反身代词进行表达。"
+    },
+    {
+      "row": 21,
+      "written_cols": [
+        0,
+        4
+      ],
+      "written_col_count": 2,
+      "text_preview": "4) 能读懂健康安全语篇并复述关键事件。"
+    },
+    {
+      "row": 22,
+      "written_cols": [
+        0,
+        4
+      ],
+      "written_col_count": 2,
+      "text_preview": "5) 能完成健康宣传册项目并进行展示反思。"
+    },
+    {
+      "row": 25,
+      "written_cols": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "written_col_count": 4,
+      "text_preview": "目标1：病症识别；标准：说出6种病症及症状；方式：听说任务单；主体：教师+学生"
+    },
+    {
+      "row": 26,
+      "written_cols": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "written_col_count": 4,
+      "text_preview": "目标2：建议表达；标准：完成3轮建议对话；方式：角色扮演；主体：教师+同伴"
+    },
+    {
+      "row": 27,
+      "written_cols": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "written_col_count": 4,
+      "text_preview": "目标3：语法运用；标准：反身代词使用正确率80%以上；方式：课堂练习；主体：教师"
+    },
+    {
+      "row": 28,
+      "written_cols": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "written_col_count": 4,
+      "text_preview": "目标4：阅读复述；标准：完成排序并复述因果链；方式：阅读任务；主体：教师+小组"
+    },
+    {
+      "row": 29,
+      "written_cols": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "written_col_count": 4,
+      "text_preview": "目标5：项目产出；标准：内容完整、建议可执行；方式：展示+量规；主体：教师+同伴+自评"
+    },
+    {
+      "row": 38,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "项目作业：小组完成 Health Brochure，呈现成因、症状、风险、应对与预防；展示后提交修订版。"
+    },
+    {
+      "row": 41,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "实施后复盘建议：关注建议表达准确度、评价一致性、分层任务有效性并迭代优化。"
+    }
+  ],
+  "table_1": [
+    {
+      "row": 1,
+      "written_cols": [
+        3
+      ],
+      "written_col_count": 1,
+      "text_preview": "Section A 1a-Pronunciation"
+    },
+    {
+      "row": 3,
+      "written_cols": [
+        3
+      ],
+      "written_col_count": 1,
+      "text_preview": "What: 病症词汇与问病情句型。 Why: 建立健康话题表达起点。 How: 图片匹配+听力+对话练习。"
+    },
+    {
+      "row": 6,
+      "written_cols": [
+        0,
+        5,
+        8
+      ],
+      "written_col_count": 3,
+      "text_preview": "目标对接：识别病症词汇；完成基础问答；形成健康沟通意识。"
+    },
+    {
+      "row": 9,
+      "written_cols": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "评价任务1：词汇识别；标准：匹配正确；方式：配对活动；主体：教师。"
+    },
+    {
+      "row": 10,
+      "written_cols": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "评价任务2：问答表达；标准：2轮完整；方式：同伴对练；主体：同伴。"
+    },
+    {
+      "row": 11,
+      "written_cols": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "评价任务3：发音表现；标准：关键词发音准确；方式：跟读展示；主体：教师。"
+    },
+    {
+      "row": 14,
+      "written_cols": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节一（导入）：看图猜病症，激活经验。"
+    },
+    {
+      "row": 17,
+      "written_cols": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节二（建构）：听力获取‘症状-原因’信息，句型操练。"
+    },
+    {
+      "row": 20,
+      "written_cols": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节三（产出）：角色扮演医生-患者对话。"
+    },
+    {
+      "row": 22,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "本课总结：完成病症识别与问病情基础表达。"
+    },
+    {
+      "row": 24,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "板书：What's wrong? / I have ... / What happened?"
+    },
+    {
+      "row": 26,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "Basic: 病症词汇卡片。 Extended: 30秒问病情对话录音。"
+    }
+  ],
+  "table_2": [
+    {
+      "row": 1,
+      "written_cols": [
+        3
+      ],
+      "written_col_count": 1,
+      "text_preview": "Section A 2a-2e"
+    },
+    {
+      "row": 3,
+      "written_cols": [
+        3
+      ],
+      "written_col_count": 1,
+      "text_preview": "What: 建议表达学习。 Why: 提升健康问题沟通能力。 How: 听力提取+情景对话。"
+    },
+    {
+      "row": 6,
+      "written_cols": [
+        0,
+        5,
+        7
+      ],
+      "written_col_count": 3,
+      "text_preview": "目标对接：理解建议表达；运用建议句型；完成听说输出。"
+    },
+    {
+      "row": 8,
+      "written_cols": [
+        4,
+        6,
+        9
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务1：识别建议信息；标准：听力抓取准确；方式：听力任务；主体：教师。"
+    },
+    {
+      "row": 9,
+      "written_cols": [
+        4,
+        6,
+        9
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务2：提出建议；标准：2条可行建议；方式：口语任务；主体：同伴。"
+    },
+    {
+      "row": 10,
+      "written_cols": [
+        4,
+        6,
+        9
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务3：综合输出；标准：情景对话完整；方式：展示；主体：教师+小组。"
+    },
+    {
+      "row": 13,
+      "written_cols": [
+        0,
+        2,
+        5,
+        8
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节一：复习病症词汇并导入建议结构。"
+    },
+    {
+      "row": 16,
+      "written_cols": [
+        0,
+        2,
+        8
+      ],
+      "written_col_count": 3,
+      "text_preview": "环节二：完成校医建议信息提取。"
+    },
+    {
+      "row": 19,
+      "written_cols": [
+        0,
+        2,
+        5,
+        8
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节三：两人对话迁移应用。"
+    },
+    {
+      "row": 21,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "本课总结：能围绕健康问题提出建议并回应。"
+    },
+    {
+      "row": 22,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "板书：You should... / You could... / You shouldn't..."
+    },
+    {
+      "row": 23,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "Basic: 建议句型改写。 Extended: 校园健康咨询角脚本。"
+    }
+  ],
+  "table_3": [
+    {
+      "row": 1,
+      "written_cols": [
+        2
+      ],
+      "written_col_count": 1,
+      "text_preview": "Unit 2 Grammar Focus"
+    },
+    {
+      "row": 3,
+      "written_cols": [
+        2
+      ],
+      "written_col_count": 1,
+      "text_preview": "What: 情态动词建议表达与反身代词。 Why: 提升表达准确性。 How: 观察-归纳-应用。"
+    },
+    {
+      "row": 6,
+      "written_cols": [
+        0,
+        5,
+        6
+      ],
+      "written_col_count": 3,
+      "text_preview": "目标对接：掌握规则；完成练习；迁移到健康建议表达。"
+    },
+    {
+      "row": 8,
+      "written_cols": [
+        3,
+        5,
+        8
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务1：规则识别；标准：能解释结构；方式：语法发现；主体：教师。"
+    },
+    {
+      "row": 9,
+      "written_cols": [
+        3,
+        5,
+        8
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务2：语境应用；标准：填空与改错完成；方式：练习单；主体：教师。"
+    },
+    {
+      "row": 10,
+      "written_cols": [
+        3,
+        5,
+        8
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务3：迁移表达；标准：对话中正确使用；方式：口头任务；主体：同伴。"
+    },
+    {
+      "row": 13,
+      "written_cols": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节一：语料观察并归纳规则。"
+    },
+    {
+      "row": 16,
+      "written_cols": [
+        0,
+        1,
+        5,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节二：分层练习处理易错点。"
+    },
+    {
+      "row": 19,
+      "written_cols": [
+        0,
+        1,
+        5,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节三：在健康情境中迁移应用。"
+    },
+    {
+      "row": 21,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "本课总结：语法知识可服务真实沟通。"
+    },
+    {
+      "row": 22,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "板书：Advice Modals + Reflexive Pronouns"
+    },
+    {
+      "row": 23,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "Basic: 语法巩固。 Extended: 我的健康建议短文。"
+    }
+  ],
+  "table_4": [
+    {
+      "row": 1,
+      "written_cols": [
+        2
+      ],
+      "written_col_count": 1,
+      "text_preview": "Section B 1a-1d"
+    },
+    {
+      "row": 3,
+      "written_cols": [
+        2
+      ],
+      "written_col_count": 1,
+      "text_preview": "What: 事故叙事阅读与安全处置。 Why: 培养风险意识。 How: 阅读排序+复述+讨论。"
+    },
+    {
+      "row": 6,
+      "written_cols": [
+        0,
+        4,
+        6
+      ],
+      "written_col_count": 3,
+      "text_preview": "目标对接：提取事件信息；表达安全建议；复述因果链。"
+    },
+    {
+      "row": 8,
+      "written_cols": [
+        3,
+        5,
+        7
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务1：信息提取；标准：事件排序正确；方式：阅读任务；主体：教师。"
+    },
+    {
+      "row": 9,
+      "written_cols": [
+        3,
+        5,
+        7
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务2：策略表达；标准：2条安全建议；方式：小组讨论；主体：同伴。"
+    },
+    {
+      "row": 10,
+      "written_cols": [
+        3,
+        5,
+        7
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务3：复述能力；标准：因果链完整；方式：口头复述；主体：教师。"
+    },
+    {
+      "row": 13,
+      "written_cols": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节一：看图预测事故。"
+    },
+    {
+      "row": 16,
+      "written_cols": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节二：精读文本定位起火原因与应对步骤。"
+    },
+    {
+      "row": 19,
+      "written_cols": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节三：复述并讨论家庭防火要点。"
+    },
+    {
+      "row": 21,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "本课总结：理解事故叙事并能提出安全建议。"
+    },
+    {
+      "row": 22,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "板书：How did it happen? / What should we do to stay safe?"
+    },
+    {
+      "row": 23,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "Basic: 复述提纲。 Extended: 家庭防火提示卡。"
+    }
+  ],
+  "table_5": [
+    {
+      "row": 1,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "Section B 2a-2b"
+    },
+    {
+      "row": 3,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "What: 综合阅读与表达准备。 Why: 服务项目输出。 How: 信息整合+结构化表达。"
+    },
+    {
+      "row": 6,
+      "written_cols": [
+        0,
+        4,
+        7
+      ],
+      "written_col_count": 3,
+      "text_preview": "目标对接：整合信息；组织表达；迁移到项目文案。"
+    },
+    {
+      "row": 8,
+      "written_cols": [
+        3,
+        5,
+        8
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务1：信息整合；标准：要点完整；方式：阅读任务单；主体：教师。"
+    },
+    {
+      "row": 9,
+      "written_cols": [
+        3,
+        5,
+        8
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务2：表达组织；标准：结构清晰；方式：写作支架；主体：教师。"
+    },
+    {
+      "row": 10,
+      "written_cols": [
+        3,
+        5,
+        8
+      ],
+      "written_col_count": 3,
+      "text_preview": "评价任务3：迁移应用；标准：形成项目草稿；方式：小组共创；主体：小组。"
+    },
+    {
+      "row": 13,
+      "written_cols": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节一：回顾语言点并明确输出目标。"
+    },
+    {
+      "row": 16,
+      "written_cols": [
+        0,
+        2,
+        4,
+        8
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节二：提取并重组问题-建议-预防信息。"
+    },
+    {
+      "row": 19,
+      "written_cols": [
+        0,
+        2,
+        4,
+        8
+      ],
+      "written_col_count": 4,
+      "text_preview": "环节三：形成项目文案初稿并汇报。"
+    },
+    {
+      "row": 21,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "本课总结：可围绕健康主题进行结构化表达。"
+    },
+    {
+      "row": 22,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "板书：Problem - Cause - Advice - Prevention"
+    },
+    {
+      "row": 23,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "Basic: 段落改写。 Extended: 补充真实案例并给建议。"
+    }
+  ],
+  "table_6": [
+    {
+      "row": 1,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "Unit 2 Project: Make a Health Brochure"
+    },
+    {
+      "row": 3,
+      "written_cols": [
+        1
+      ],
+      "written_col_count": 1,
+      "text_preview": "项目内容：围绕一种健康问题完成研究、制作宣传册并展示。"
+    },
+    {
+      "row": 6,
+      "written_cols": [
+        0,
+        4,
+        6
+      ],
+      "written_col_count": 3,
+      "text_preview": "目标：整合单元语言；完成协作产出；在展示反馈中迭代改进。"
+    },
+    {
+      "row": 9,
+      "written_cols": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "written_col_count": 5,
+      "text_preview": "评价内容：信息准确性（成因/症状/建议科学）。"
+    },
+    {
+      "row": 10,
+      "written_cols": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "written_col_count": 5,
+      "text_preview": "评价内容：表达质量（结构清晰、语言基本准确）。"
+    },
+    {
+      "row": 11,
+      "written_cols": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "written_col_count": 5,
+      "text_preview": "评价内容：协作表现（分工明确、过程可追踪）。"
+    },
+    {
+      "row": 12,
+      "written_cols": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "written_col_count": 5,
+      "text_preview": "评价内容：展示效果（讲解清楚、可回应提问）。"
+    },
+    {
+      "row": 15,
+      "written_cols": [
+        2
+      ],
+      "written_col_count": 1,
+      "text_preview": "准备阶段：确定主题与分工，明确评价标准。"
+    },
+    {
+      "row": 16,
+      "written_cols": [
+        2
+      ],
+      "written_col_count": 1,
+      "text_preview": "第一阶段：资料检索与信息筛选，完成初稿。"
+    },
+    {
+      "row": 17,
+      "written_cols": [
+        2
+      ],
+      "written_col_count": 1,
+      "text_preview": "第二阶段：组内演练与互评，修订宣传册。"
+    },
+    {
+      "row": 18,
+      "written_cols": [
+        2
+      ],
+      "written_col_count": 1,
+      "text_preview": "第三阶段：全班展示与问答，提交最终版。"
+    },
+    {
+      "row": 19,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "本课总结：完成从语言输入到项目输出的迁移。"
+    },
+    {
+      "row": 20,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "板书：Problem-Cause-Symptom-Advice-Prevention"
+    },
+    {
+      "row": 21,
+      "written_cols": [
+        0
+      ],
+      "written_col_count": 1,
+      "text_preview": "Basic: 项目反思单。 Extended: 将宣传册改写为1分钟讲解脚本。"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+## period check
+R31: Period 1|Section A (1a-2c/2d)
+R32: Period 2|Section A (3a-3d)
+R33: Period 3|Grammar Focus (4a-4c/4d)
+R34: Period 4|Section B (1a-1d/1e)
+R35: Period 5|Vocabulary in Use (2a-2c)
+R36: Period 6|Section B (3a-3c)
+
+## title check
+T1 title=Period 1: Section A (1a-2c/2d)
+T2 title=Period 2: Section A (3a-3d)
+T3 title=Period 3: Grammar Focus (4a-4c/4d)
+T4 title=Period 4: Section B (1a-1d/1e)
+T5 title=Period 5: Vocabulary in Use (2a-2c)
+T6 title=Period 6: Section B (3a-3c)
+
+## homework check
+T1 R26: Basic: 完成词汇与听力任务单。 Extended: 写3组健康建议对话并录音。
+T2 R23: Basic: 完成3b信息表与对话填空。 Extended: 自拟病例并写医患对话。
+T3 R23: Basic: 4a-4c巩固题。 Extended: 完成4d创意表演并写反思句。
+T4 R23: Basic: 完成1c/1d。 Extended: 完成1e讨论记录并写安全倡议。
+T5 R23: Basic: 完成2a-2c。 Extended: 自拟5句健康语境句并同伴互改。
+T6 R21: Basic: 完成3b与3c初稿。 Extended: 优化对话并补充1段健康建议。
+
+## reflection blank check
+T1 reflection row 27 next=""
+
+## unit test check
+单元项目作业：完成健康主题任务单（可选展示）。单元测试题：1) 词汇选择；2) 情景对话补全；3) should/could语法填空；4) 反身代词填空；5) 阅读理解（A Cooking Accident）；6) 建议表达任务；7) 60-80词健康短文。
+
+## summary
+fail_count=0
